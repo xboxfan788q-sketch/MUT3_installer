@@ -1,0 +1,17 @@
+# Build output
+Output/
+*.exe.log
+
+# Auto-downloaded prerequisites
+resources/prereqs/VC_redist.x86.exe
+resources/prereqs/VC_redist.x64.exe
+
+# User-supplied large files (tracked separately)
+resources/drivers/openport2_setup_*.exe
+resources/mut3/SEPE_*.zip
+resources/paris/ParisCY_*.zip
+
+# Temp / IDE
+*.tmp
+.vs/
+*.user
